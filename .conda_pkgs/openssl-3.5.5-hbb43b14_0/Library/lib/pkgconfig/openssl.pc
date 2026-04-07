@@ -1,9 +1,0 @@
-prefix=C:/Users/task_177211862876531/croot/openssl_1772119160385/_h_env/Library 
-exec_prefix=${prefix}
-libdir=${exec_prefix}/lib
-includedir=${prefix}/include
-
-Name: OpenSSL
-Description: Secure Sockets Layer and cryptography libraries and tools
-Requires: libssl libcrypto
-Version: 3.5.5 

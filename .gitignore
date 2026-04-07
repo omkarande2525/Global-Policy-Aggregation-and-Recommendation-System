@@ -53,3 +53,6 @@ dist/
 # IDE
 .vscode/
 .idea/
+
+.conda_pkgs/
+.conda*/
