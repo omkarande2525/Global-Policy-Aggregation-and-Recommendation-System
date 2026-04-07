@@ -1,0 +1,24 @@
+{
+  "name": "vc14_runtime",
+  "version": "14.44.35208",
+  "build": "h4927774_10",
+  "build_number": 10,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "vc14_runtime-14.44.35208-h4927774_10.conda",
+  "md5": "13296ea2847729c01c316b089cb28337",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/vc14_runtime-14.44.35208-h4927774_10.conda",
+  "sha256": "747f5d55439e327d3b035c0078be59991ffa5683542fbcecbcc6abcfff50588a",
+  "arch": "x86_64",
+  "platform": "win32",
+  "depends": [
+    "ucrt >=10.0.20348.0"
+  ],
+  "constrains": [
+    "vs2015_runtime 14.44.35208.* *_10"
+  ],
+  "license": "LicenseRef-MicrosoftVisualCpp2015-2022Runtime",
+  "license_family": "Proprietary",
+  "timestamp": 1752199754000,
+  "size": 845189
+}

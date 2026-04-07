@@ -1,0 +1,11 @@
+{
+  "mod": "Tue, 31 Mar 2026 20:50:42 GMT",
+  "etag": "\"c1d50194f6465700fa225f854f070852\"",
+  "cache_control": "public, max-age=30",
+  "blake2_256_nominal": "699f592c254a0f3ad1ee7186d26d9a86274ac876e228654d0745cd7efce1cd9d",
+  "blake2_256": "699f592c254a0f3ad1ee7186d26d9a86274ac876e228654d0745cd7efce1cd9d",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch",
+  "size": 6379368,
+  "mtime_ns": 1775044010680763900,
+  "refresh_ns": 1775044010700592100
+}

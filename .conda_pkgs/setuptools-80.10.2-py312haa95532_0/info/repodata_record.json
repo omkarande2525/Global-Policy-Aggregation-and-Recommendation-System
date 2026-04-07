@@ -1,0 +1,22 @@
+{
+  "name": "setuptools",
+  "version": "80.10.2",
+  "build": "py312haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "setuptools-80.10.2-py312haa95532_0.conda",
+  "md5": "750bc81ab3c17f3c2c184605a6a1e105",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/setuptools-80.10.2-py312haa95532_0.conda",
+  "sha256": "dbb1dc82387b8e09783b5ba5b5cf031eed5070240cc71d80c5ae7e22ec5a5497",
+  "arch": "x86_64",
+  "platform": "win32",
+  "depends": [
+    "python >=3.12,<3.13.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "license_family": "MIT",
+  "timestamp": 1770136118000,
+  "size": 1741468
+}

@@ -1,0 +1,11 @@
+{
+  "mod": "Wed, 01 Apr 2026 10:39:45 GMT",
+  "etag": "\"99332a6b22d2ba9e96649ebaf02d9e0d\"",
+  "cache_control": "public, max-age=30",
+  "blake2_256_nominal": "ef4cd57c352d1b62923cd08a75d7e3d05c48a268f2aae27a74fa520c94166758",
+  "blake2_256": "ef4cd57c352d1b62923cd08a75d7e3d05c48a268f2aae27a74fa520c94166758",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64",
+  "size": 85742794,
+  "mtime_ns": 1775044010986144400,
+  "refresh_ns": 1775044011289273700
+}

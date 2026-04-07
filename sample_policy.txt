@@ -1,0 +1,5 @@
+This is a mock policy document for testing.
+All employees must adhere to the data privacy and protection guidelines.
+Personal user data, such as email addresses and phone numbers, must not be shared with third parties without explicit consent.
+
+Violation of these policies will result in immediate termination, as per the compliance regulations outlined in section 52 of the employee handbook.

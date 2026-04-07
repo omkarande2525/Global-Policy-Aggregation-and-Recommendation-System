@@ -1,0 +1,13 @@
+requests==2.31.0
+beautifulsoup4==4.12.3
+pdfplumber
+spacy
+pymongo==4.6.2
+fastapi
+uvicorn
+httpx
+transformers==4.41.2
+sentencepiece
+accelerate
+torch
+python-multipart

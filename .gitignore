@@ -1,0 +1,55 @@
+# Environments
+.venv/
+.conda312/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ML / Models
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.h5
+*.model
+*.onnx
+
+# HuggingFace / Cache
+.cache/
+huggingface/
+transformers/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Logs
+*.log
+*.tmp
+
+# DB
+*.db
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/

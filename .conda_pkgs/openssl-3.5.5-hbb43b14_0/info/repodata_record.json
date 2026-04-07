@@ -1,0 +1,25 @@
+{
+  "name": "openssl",
+  "version": "3.5.5",
+  "build": "hbb43b14_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "openssl-3.5.5-hbb43b14_0.conda",
+  "md5": "06f0b0505049ec5179fa18c61974bcfb",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/openssl-3.5.5-hbb43b14_0.conda",
+  "sha256": "74838df34c6e4e0d5279a33b7d82ca287b42c45c468e9993668b94fefea1853c",
+  "arch": "x86_64",
+  "platform": "win32",
+  "depends": [
+    "ca-certificates",
+    "ucrt >=10.0.20348.0",
+    "vc >=14.3,<15",
+    "vc14_runtime >=14.44.35208"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "license_family": "Apache",
+  "timestamp": 1772121458000,
+  "size": 9306859
+}
